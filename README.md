@@ -1,2 +1,2 @@
-# WSG
-Whats sounds good?
+# WG
+What’s good?
